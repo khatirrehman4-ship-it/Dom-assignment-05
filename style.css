@@ -1,0 +1,82 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #222222;
+  padding: 24px;
+  transition: background-color 0.3s ease;
+}
+
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 1.6rem;
+}
+
+.task-card {
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.task-card h2 {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.task-card p {
+  margin-bottom: 10px;
+}
+
+button {
+  padding: 8px 14px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 8px 10px;
+  margin-bottom: 10px;
+  border: 1px solid #bbbbbb;
+  border-radius: 5px;
+  font-size: 0.95rem;
+}
+
+.hover-box {
+  width: 220px;
+  height: 110px;
+  background-color: #e2e8f0;
+  color: #1e293b;
+  border: 2px solid #94a3b8;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.hover-box.hovered {
+  background-color: #0f766e;
+  color: #ffffff;
+}
